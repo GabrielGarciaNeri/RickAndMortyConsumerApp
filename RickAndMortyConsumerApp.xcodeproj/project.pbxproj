@@ -1,0 +1,695 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		57D870292EF12E2D00F016B3 /* RickAndMortyConsumerApp Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 57D870282EF12E2D00F016B3 /* RickAndMortyConsumerApp Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		57D8702A2EF12E2D00F016B3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 57D8701C2EF12E2D00F016B3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 57D870272EF12E2D00F016B3;
+			remoteInfo = "RickAndMortyConsumerApp Watch App";
+		};
+		57D870382EF12E2F00F016B3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 57D8701C2EF12E2D00F016B3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 57D870272EF12E2D00F016B3;
+			remoteInfo = "RickAndMortyConsumerApp Watch App";
+		};
+		57D870422EF12E2F00F016B3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 57D8701C2EF12E2D00F016B3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 57D870272EF12E2D00F016B3;
+			remoteInfo = "RickAndMortyConsumerApp Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		57D8704E2EF12E2F00F016B3 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				57D870292EF12E2D00F016B3 /* RickAndMortyConsumerApp Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		57D870222EF12E2D00F016B3 /* RickAndMortyConsumerApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RickAndMortyConsumerApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		57D870282EF12E2D00F016B3 /* RickAndMortyConsumerApp Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "RickAndMortyConsumerApp Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		57D870372EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "RickAndMortyConsumerApp Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		57D870412EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "RickAndMortyConsumerApp Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		57D8702C2EF12E2D00F016B3 /* RickAndMortyConsumerApp Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "RickAndMortyConsumerApp Watch App";
+			sourceTree = "<group>";
+		};
+		57D8703A2EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "RickAndMortyConsumerApp Watch AppTests";
+			sourceTree = "<group>";
+		};
+		57D870442EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "RickAndMortyConsumerApp Watch AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		57D870252EF12E2D00F016B3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57D870342EF12E2F00F016B3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57D8703E2EF12E2F00F016B3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		57D8701B2EF12E2D00F016B3 = {
+			isa = PBXGroup;
+			children = (
+				57D8702C2EF12E2D00F016B3 /* RickAndMortyConsumerApp Watch App */,
+				57D8703A2EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppTests */,
+				57D870442EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppUITests */,
+				57D870232EF12E2D00F016B3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		57D870232EF12E2D00F016B3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				57D870222EF12E2D00F016B3 /* RickAndMortyConsumerApp.app */,
+				57D870282EF12E2D00F016B3 /* RickAndMortyConsumerApp Watch App.app */,
+				57D870372EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppTests.xctest */,
+				57D870412EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		57D870212EF12E2D00F016B3 /* RickAndMortyConsumerApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57D8704F2EF12E2F00F016B3 /* Build configuration list for PBXNativeTarget "RickAndMortyConsumerApp" */;
+			buildPhases = (
+				57D870202EF12E2D00F016B3 /* Resources */,
+				57D8704E2EF12E2F00F016B3 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				57D8702B2EF12E2D00F016B3 /* PBXTargetDependency */,
+			);
+			name = RickAndMortyConsumerApp;
+			packageProductDependencies = (
+			);
+			productName = RickAndMortyConsumerApp;
+			productReference = 57D870222EF12E2D00F016B3 /* RickAndMortyConsumerApp.app */;
+			productType = "com.apple.product-type.application.watchapp2-container";
+		};
+		57D870272EF12E2D00F016B3 /* RickAndMortyConsumerApp Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57D8704B2EF12E2F00F016B3 /* Build configuration list for PBXNativeTarget "RickAndMortyConsumerApp Watch App" */;
+			buildPhases = (
+				57D870242EF12E2D00F016B3 /* Sources */,
+				57D870252EF12E2D00F016B3 /* Frameworks */,
+				57D870262EF12E2D00F016B3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				57D8702C2EF12E2D00F016B3 /* RickAndMortyConsumerApp Watch App */,
+			);
+			name = "RickAndMortyConsumerApp Watch App";
+			packageProductDependencies = (
+			);
+			productName = "RickAndMortyConsumerApp Watch App";
+			productReference = 57D870282EF12E2D00F016B3 /* RickAndMortyConsumerApp Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		57D870362EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57D870522EF12E2F00F016B3 /* Build configuration list for PBXNativeTarget "RickAndMortyConsumerApp Watch AppTests" */;
+			buildPhases = (
+				57D870332EF12E2F00F016B3 /* Sources */,
+				57D870342EF12E2F00F016B3 /* Frameworks */,
+				57D870352EF12E2F00F016B3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				57D870392EF12E2F00F016B3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				57D8703A2EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppTests */,
+			);
+			name = "RickAndMortyConsumerApp Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "RickAndMortyConsumerApp Watch AppTests";
+			productReference = 57D870372EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		57D870402EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57D870552EF12E2F00F016B3 /* Build configuration list for PBXNativeTarget "RickAndMortyConsumerApp Watch AppUITests" */;
+			buildPhases = (
+				57D8703D2EF12E2F00F016B3 /* Sources */,
+				57D8703E2EF12E2F00F016B3 /* Frameworks */,
+				57D8703F2EF12E2F00F016B3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				57D870432EF12E2F00F016B3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				57D870442EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppUITests */,
+			);
+			name = "RickAndMortyConsumerApp Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "RickAndMortyConsumerApp Watch AppUITests";
+			productReference = 57D870412EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		57D8701C2EF12E2D00F016B3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					57D870212EF12E2D00F016B3 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					57D870272EF12E2D00F016B3 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					57D870362EF12E2F00F016B3 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 57D870272EF12E2D00F016B3;
+					};
+					57D870402EF12E2F00F016B3 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 57D870272EF12E2D00F016B3;
+					};
+				};
+			};
+			buildConfigurationList = 57D8701F2EF12E2D00F016B3 /* Build configuration list for PBXProject "RickAndMortyConsumerApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 57D8701B2EF12E2D00F016B3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 57D870232EF12E2D00F016B3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				57D870212EF12E2D00F016B3 /* RickAndMortyConsumerApp */,
+				57D870272EF12E2D00F016B3 /* RickAndMortyConsumerApp Watch App */,
+				57D870362EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppTests */,
+				57D870402EF12E2F00F016B3 /* RickAndMortyConsumerApp Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		57D870202EF12E2D00F016B3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57D870262EF12E2D00F016B3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57D870352EF12E2F00F016B3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57D8703F2EF12E2F00F016B3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		57D870242EF12E2D00F016B3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57D870332EF12E2F00F016B3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57D8703D2EF12E2F00F016B3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		57D8702B2EF12E2D00F016B3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 57D870272EF12E2D00F016B3 /* RickAndMortyConsumerApp Watch App */;
+			targetProxy = 57D8702A2EF12E2D00F016B3 /* PBXContainerItemProxy */;
+		};
+		57D870392EF12E2F00F016B3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 57D870272EF12E2D00F016B3 /* RickAndMortyConsumerApp Watch App */;
+			targetProxy = 57D870382EF12E2F00F016B3 /* PBXContainerItemProxy */;
+		};
+		57D870432EF12E2F00F016B3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 57D870272EF12E2D00F016B3 /* RickAndMortyConsumerApp Watch App */;
+			targetProxy = 57D870422EF12E2F00F016B3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		57D870492EF12E2F00F016B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		57D8704A2EF12E2F00F016B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = SX23D6M933;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		57D8704C2EF12E2F00F016B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = RickAndMortyConsumerApp;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.garciaNeri.RickAndMortyConsumerApp.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		57D8704D2EF12E2F00F016B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = RickAndMortyConsumerApp;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.garciaNeri.RickAndMortyConsumerApp.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		57D870502EF12E2F00F016B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				INFOPLIST_KEY_CFBundleDisplayName = RickAndMortyConsumerApp;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.garciaNeri.RickAndMortyConsumerApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		57D870512EF12E2F00F016B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				INFOPLIST_KEY_CFBundleDisplayName = RickAndMortyConsumerApp;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.garciaNeri.RickAndMortyConsumerApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		57D870532EF12E2F00F016B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.garciaNeri.RickAndMortyConsumerApp-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RickAndMortyConsumerApp Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RickAndMortyConsumerApp Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		57D870542EF12E2F00F016B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.garciaNeri.RickAndMortyConsumerApp-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RickAndMortyConsumerApp Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RickAndMortyConsumerApp Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		57D870562EF12E2F00F016B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.garciaNeri.RickAndMortyConsumerApp-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "RickAndMortyConsumerApp Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		57D870572EF12E2F00F016B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.garciaNeri.RickAndMortyConsumerApp-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "RickAndMortyConsumerApp Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		57D8701F2EF12E2D00F016B3 /* Build configuration list for PBXProject "RickAndMortyConsumerApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57D870492EF12E2F00F016B3 /* Debug */,
+				57D8704A2EF12E2F00F016B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57D8704B2EF12E2F00F016B3 /* Build configuration list for PBXNativeTarget "RickAndMortyConsumerApp Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57D8704C2EF12E2F00F016B3 /* Debug */,
+				57D8704D2EF12E2F00F016B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57D8704F2EF12E2F00F016B3 /* Build configuration list for PBXNativeTarget "RickAndMortyConsumerApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57D870502EF12E2F00F016B3 /* Debug */,
+				57D870512EF12E2F00F016B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57D870522EF12E2F00F016B3 /* Build configuration list for PBXNativeTarget "RickAndMortyConsumerApp Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57D870532EF12E2F00F016B3 /* Debug */,
+				57D870542EF12E2F00F016B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57D870552EF12E2F00F016B3 /* Build configuration list for PBXNativeTarget "RickAndMortyConsumerApp Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57D870562EF12E2F00F016B3 /* Debug */,
+				57D870572EF12E2F00F016B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 57D8701C2EF12E2D00F016B3 /* Project object */;
+}
